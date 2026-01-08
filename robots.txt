@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://care-cure-beta.vercel.app/sitemap.xml
